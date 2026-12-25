@@ -1,0 +1,7 @@
+LIBRARY dinput8
+EXPORTS
+    DirectInput8Create = m_DirectInput8Create@20
+    DllCanUnloadNow = m_DllCanUnloadNow@0 PRIVATE
+    DllGetClassObject = m_DllGetClassObject@12 PRIVATE
+    DllRegisterServer = m_DllRegisterServer@0 PRIVATE
+    DllUnregisterServer = m_DllUnregisterServer@0 PRIVATE
